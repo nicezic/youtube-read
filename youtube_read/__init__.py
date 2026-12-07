@@ -33,7 +33,7 @@ def candidates(tracks, original, lang=None):
     if lang:
         order = of(manual, lang) + of(auto, lang)
     else:
-        order = of(manual, original) + of(auto, original) + of(manual, "en") + manual
+        order = of(manual, original) + of(manual, "en") + of(auto, original) + manual
     return list({id(t): t for t in order}.values())
 
 

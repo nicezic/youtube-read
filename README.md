@@ -10,8 +10,8 @@ youtube-read https://www.youtube.com/watch?v=aircAruvnKk
 ## Caption order
 
 1. Original-language captions written by a person
-2. Original-language auto-generated captions
-3. English captions written by a person
+2. English captions written by a person
+3. Original-language auto-generated captions
 4. Any other captions written by a person
 
 YouTube's machine-translated tracks are never used. An empty track counts as a failure and the next one is tried. Every skipped source is listed in `gaps`, and `FAILED` means no file was written.

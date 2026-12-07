@@ -11,9 +11,9 @@ def codes(tracks):
     return [t.language_code + ("*" if t.is_generated else "") for t in tracks]
 
 
-def test_original_manual_then_original_auto_then_english_manual_then_any_manual():
+def test_original_manual_then_english_manual_then_original_auto_then_any_manual():
     tracks = [track("en", False), track("ja", True), track("ja-JP", False), track("de", False)]
-    assert codes(candidates(tracks, "ja")) == ["ja-JP", "ja*", "en", "de"]
+    assert codes(candidates(tracks, "ja")) == ["ja-JP", "en", "ja*", "de"]
 
 
 def test_unknown_original_prefers_english_manual():
